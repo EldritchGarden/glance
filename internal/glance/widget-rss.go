@@ -130,15 +130,16 @@ type rssFeedItem struct {
 }
 
 type rssFeedRequest struct {
-	URL             string              `yaml:"url"`
-	Title           string              `yaml:"title"`
-	HideCategories  bool                `yaml:"hide-categories"`
-	HideDescription bool                `yaml:"hide-description"`
-	Limit           int                 `yaml:"limit"`
-	ItemLinkPrefix  string              `yaml:"item-link-prefix"`
-	Headers         map[string]string   `yaml:"headers"`
-	IsDetailed      bool                `yaml:"-"`
-	TitleKey        itemChannelPrefList `yaml:"item-channel"`
+	URL             	string              `yaml:"url"`
+	Title           	string              `yaml:"title"`
+	HideCategories  	bool                `yaml:"hide-categories"`
+	HideDescription 	bool                `yaml:"hide-description"`
+	Limit           	int                 `yaml:"limit"`
+	ItemLinkPrefix  	string              `yaml:"item-link-prefix"`
+	ThumbnailLinkPrefix string        	    `yaml:"thumbnail-link-prefix"`
+	Headers         	map[string]string   `yaml:"headers"`
+	IsDetailed      	bool                `yaml:"-"`
+	TitleKey        	itemChannelPrefList `yaml:"item-channel"`
 }
 
 type itemChannelPref struct {
